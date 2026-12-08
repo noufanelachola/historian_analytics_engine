@@ -9,6 +9,7 @@ from correlation_runner import *
 from xgboost_runner import *
 
 from consensus_runner import run_consensus
+from multiscope_consensus_runner import run_multiscope_consensus
 from dependency_graph_runner import run_dependency_graph
 
 from automatic_soft_sensor_runner import run_automatic_soft_sensor
@@ -33,7 +34,7 @@ assets = get_assets(df)
 print(f"Total Assets: {len(assets)}")
 print()
 
-validate_timestamps(df)
+# validate_timestamps(df)
 
 ### 1.1 Dependency Discovery ###
 # run_dependency_discovery(df, assets)  
@@ -48,6 +49,8 @@ validate_timestamps(df)
 # run_dependency_discovery_xgboost(df,assets)
 
 # run_consensus()
+print("\nRunning multi-scope consensus...")
+run_multiscope_consensus()
 
 # run_dependency_graph()
 
