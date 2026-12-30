@@ -20,6 +20,9 @@ from confidence_runner import run_confidence
 from dependency_guided_xgb_runner import run_dependency_guided_xgb
 
 
+from dependency_stability_runner import run_algorithm_agreement
+
+
 
 
 
@@ -49,8 +52,8 @@ print()
 # run_dependency_discovery_xgboost(df,assets)
 
 # run_consensus()
-print("\nRunning multi-scope consensus...")
-run_multiscope_consensus()
+# print("\nRunning multi-scope consensus...")
+# run_multiscope_consensus()
 
 # run_dependency_graph()
 
@@ -61,3 +64,6 @@ run_multiscope_consensus()
 
 # run_confidence()
 # run_dependency_guided_xgb(df)
+
+print("\nRunning algorithm agreement analysis...")
+run_algorithm_agreement()
